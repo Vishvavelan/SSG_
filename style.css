@@ -1,0 +1,66 @@
+/* ===== GENERAL STYLES ===== */
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    background: linear-gradient(120deg, #89f7fe, #66a6ff);
+    color: #222;
+}
+header {
+    background: white;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #0077ff;
+    animation: slideIn 1s ease-out;
+}
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin: 10px;
+    font-weight: 600;
+    transition: color 0.3s, transform 0.3s;
+}
+nav a:hover {
+    color: #0077ff;
+    transform: scale(1.1);
+}
+.copy Rights{
+    text-align: center;
+    padding: 100px 20px;
+    animation: fadeIn 1.5s ease-in;
+}
+.btn {
+    display: inline-block;
+    background: #0077ff;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+.btn:hover {
+    background: #0056b3;
+    transform: scale(1.1);
+}
+footer {
+    background: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideIn {
+    from { transform: translateX(-100px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
